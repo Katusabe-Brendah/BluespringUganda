@@ -1,0 +1,115 @@
+/* styles.css - updated to avoid image distortion */
+
+/* Theme colors */
+:root{
+  --primary: #065a86;
+  --accent: #0aa1e0;
+  --muted: #6c757d;
+}
+
+/* Reset box-sizing */
+* { box-sizing: border-box; }
+
+/* Header */
+.site-header{
+  background: linear-gradient(90deg, var(--primary), #0277b5);
+  color: #fff;
+}
+
+/* Logo: contain so it never gets stretched or cut off */
+.logo-img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain; /* show the whole logo */
+  border-radius: 8px;
+  background: rgba(255,255,255,0.04);
+}
+
+/* Generic responsive image helper (keeps image intrinsic proportions) */
+.responsive-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  max-width: 100%;
+  object-fit: contain; /* show entire image */
+}
+
+/* Decorative images where we want a consistent crop: use aspect-ratio + cover */
+.responsive-cover {
+  width: 100%;
+  display: block;
+  object-fit: cover; /* crop to fill without distortion */
+}
+
+/* Card image container using aspect-ratio to avoid sudden height changes */
+.card-img-top {
+  width: 100%;
+  aspect-ratio: 16 / 9; /* keeps consistent card image height */
+  display: block;
+  object-fit: cover; /* fills the box while preserving proportions */
+}
+
+/* Hero image container — keep attractive crop but responsive */
+.hero .hero-image {
+  width: 100%;
+  max-width: 540px;
+}
+.hero .hero-image img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(2,51,70,0.25);
+}
+
+/* Small thumbnails or portrait images (e.g. hands/people) — contain */
+.thumb {
+  width: 100%;
+  aspect-ratio: 4 / 5;
+  object-fit: contain;
+  border-radius: 6px;
+}
+
+/* CTA background layering */
+.cta {
+  background-size: cover;
+  background-position: center;
+  background-blend-mode: overlay;
+}
+
+/* Make sure plain <img> inside figures or article use object-fit: cover where suitable */
+article img, section img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Card images: ensure visual consistency across breakpoints */
+.card img { 
+  width: 100%;
+  display:block;
+}
+
+/* Footer */
+.footer { font-size: 0.95rem; }
+
+/* Accessibility focus outline */
+a:focus, button:focus, input:focus, select:focus, textarea:focus {
+  outline: 3px solid rgba(10,161,224,0.25);
+  outline-offset: 2px;
+}
+
+/* Colors utility */
+.small { color: var(--muted); }
+
+/* Responsive tweaks */
+@media (max-width: 767px) {
+  .logo-img { width: 44px; height: 44px; }
+  .hero .hero-image img { aspect-ratio: 16 / 10; max-height: 260px; }
+}
+
+/* If a browser doesn't support aspect-ratio, add a fallback: */
+@supports not (aspect-ratio: 1 / 1) {
+  .card-img-top { height: 180px; }
+  .hero .hero-image img { height: 260px; }
+}

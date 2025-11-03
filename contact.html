@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — The BlueSpring Uganda</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header bg-primary text-white">
+    <nav class="navbar container navbar-expand-lg">
+      <a class="navbar-brand text-white" href="index.html">
+        BlueSpring Uganda
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav3">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="nav3">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+          <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+  </header>
+
+  <main class="py-5">
+    <div class="container">
+      <h1>Contact & Feedback</h1>
+      <p class="lead">Reach out to volunteer, donate, partner, or ask questions. We’ll respond as quickly as possible.</p>
+
+      <div class="row g-4">
+        <div class="col-lg-6">
+          <section class="mb-4">
+            <h2 class="h5">Contact details</h2>
+            <p><strong>Address:</strong> Bwaise, Kampala, Uganda</p>
+            <p><strong>Email:</strong> <a href="mailto:info@bluespringuganda.org">info@bluespringuganda.org</a></p>
+            <p><strong>Phone:</strong> <a href="tel:+256745360202">+256 +256 745 360202</a></p>
+            <p>
+              Social:
+              <a href="https://x.com/uganda39598?s=21" target="_blank">Twitter</a> |
+              <a href="https://www.instagram.com/the_bluespring_uganda/?igsh=MmdoYnJzM2RhdGJq&utm_source=qr#" target="_blank">Instagram</a>
+            </p>
+          </section>
+
+          <section>
+           <h2 class="h5">Visit us</h2>
+<div class="ratio ratio-4x3 border rounded">
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.8!2d32.560023214591796!3d0.35005849999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x177dbc78b3e7c82f%3A0x3f9e5a93a80b7a0a!2sBwaise%2C%20Kampala%2C%20Uganda!5e0!3m2!1sen!2sug!4v1730660777777" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+          </section>
+        </div>
+
+        <div class="col-lg-6">
+          <section aria-labelledby="formHeading">
+            <h2 id="formHeading" class="h5">Send us a message</h2>
+
+            <!-- Contact form -->
+            <form id="contactForm" novalidate>
+              <div class="mb-3">
+                <label for="name" class="form-label">Full name</label>
+                <input type="text" id="name" name="name" class="form-control" required aria-required="true">
+                <div class="invalid-feedback">Please enter your name.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="email" class="form-label">Email address</label>
+                <input type="email" id="email" name="email" class="form-control" required>
+                <div class="invalid-feedback">Please provide a valid email.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="phone" class="form-label">Phone (optional)</label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="+256...">
+              </div>
+
+              <div class="mb-3">
+                <label for="topic" class="form-label">Topic</label>
+                <select id="topic" name="topic" class="form-select" required>
+                  <option value="">Choose...</option>
+                  <option>Volunteer</option>
+                  <option>Donate</option>
+                  <option>Partnership</option>
+                  <option>General question</option>
+                </select>
+                <div class="invalid-feedback">Please choose a topic.</div>
+              </div>
+
+              <div class="mb-3">
+                <label for="message" class="form-label">Message</label>
+                <textarea id="message" name="message" class="form-control" rows="5" required></textarea>
+                <div class="invalid-feedback">Please write a short message.</div>
+              </div>
+
+              <div class="mb-3 form-check">
+                <input type="checkbox" class="form-check-input" id="consent" required>
+                <label class="form-check-label" for="consent">I agree to be contacted about my message.</label>
+                <div class="invalid-feedback">You must agree before sending.</div>
+              </div>
+
+              <button type="submit" class="btn btn-primary">Send message</button>
+              <button type="reset" class="btn btn-outline-secondary ms-2">Reset</button>
+            </form>
+
+            <div id="formAlert" class="alert alert-success mt-3 d-none" role="status">
+              Thank you! Your message has been received. We'll get back to you shortly.
+            </div>
+          </section>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer py-4 bg-white border-top">
+    <div class="container d-md-flex justify-content-between align-items-center">
+      <div>
+        <strong>The BlueSpring Uganda</strong>
+        <div class="small">Email: <a href="mailto:info@bluespringuganda.org">info@bluespringuganda.org</a> • Phone: <a href="tel:+256745360202">+256 745360202</a></div>
+      </div>
+      <div class="small">© <span id="year"></span> BlueSpring Uganda</div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
